@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+header {
+    background: linear-gradient(to right, #307, #654);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+header h1 { 
+	animation: flutuar 2s ease-in-out infinite; 
+}
+@keyframes flutuar { 0% { transform: translateY(0); } 50% { transform: translateY(-5px); } 100% { transform: translateY(0); } }
+@keyframes flutuar { 0% { transform: translateY(0); color:#f28c28; } 50% { transform: translateY(-5px); color:#e63946; } 100% { transform: translateY(0); color:#f28c28; } }
+
+nav {
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+}
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.secao {
+    margin-bottom: 60px;
+    text-align: center;
+}
+.destaque {
+    background-color: #9C6CCB;
+    padding: 20px;
+    border-radius: 10px;
+}
+.imagem {
+    width: 60%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+video {
+    width: 70%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+.contacto {
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 10px;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+img:hover {
+transform: scale(1.0);
+transition: 0.5s;
+}
+
+.imagens-flex{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+.galeria{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+nav{
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.imagem:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+.card-trofeu{
+
+position:relative;
+
+width:700px;
+
+height:350px;
+
+margin:40px auto;
+
+}
+.fundo-card{
+
+position:absolute;
+
+right:0;
+
+top:0;
+
+width:85%;
+
+height:100%;
+
+background-color:#1f4f4f;
+
+border-radius:15px;
+
+z-index:1;
+
+}
+.img-card{
+
+position:absolute;
+
+left:0;
+
+top:50%;
+
+transform:translateY(-50%);
+
+width:350px;
+
+height:auto;
+
+z-index:2;
+
+}
+.texto-card{
+
+position:absolute;
+
+right:40px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+background:white;
+
+padding:20px;
+
+width:300px;
+
+border-radius:10px;
+
+box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+
+z-index:3;
+
+font-size:20px;
+
+}
